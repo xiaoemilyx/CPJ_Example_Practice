@@ -2,8 +2,17 @@
  * Represents a basic dog that can fetch and speak.
  */
 public class Dog {
-    private String speech = "Woof!";
-            private String name = "Choy Boy";
+    public static final String GEWS= "Canis";
+
+    private String speech;
+    private String  name;
+
+    public Dog(String dogName, String dogSpeech){
+
+        speech = dogSpeech;
+        name = dogName;
+
+    }
 
     /**
      * Dog retrieves specified object.
